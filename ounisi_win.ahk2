@@ -1,0 +1,94 @@
+ListLines(false)
+
+Lshift::z
+a::e
+z::x
+w::l
+s::i
+x::c
+e::u
+d::a
+c::v
+r::f
+f::o
+v::sc033
+g::-
+j::k
+m::g
+i::w
+k::t
+sc033::d
+o::r
+l::n
+.::m
+p::y
+sc027::s
+/::j
+@::y
+sc028::h
+sc073::b
+]::p
+
+sc079::Space
+sc07B::Enter
+RAlt::Lshift
+Space::BS
+
+; Microsoft IMEの設定で変換を「IME-オン」にしてね
+. & /::Send("{vk1C}")
+
+; Microsoft IMEの設定で無変換を「IME-オフ」にしてね
+x & z::Send("{vk1D}")
+
+Space & Lshift::Send("{Blind}+4")
+Space & a::Send("{Blind}0")
+Space & z::Send("{Blind}7")
+Space & w::Send("{Blind}1")
+Space & s::Send("{Blind}4")
+Space & x::Send("{Blind}8")
+Space & e::Send("{Blind}2")
+Space & d::Send("{Blind}5")
+Space & c::Send("{Blind}9")
+Space & r::Send("{Blind}3")
+Space & f::Send("{Blind}6")
+Space & v::Send("{Blind}.")
+Space & j::Send("{Blind}{U+005E}")
+Space & m::Send("{Blind}{U+005F}")
+Space & i::Send("{Blind}{U+003C}")
+Space & k::Send("{Blind}{U+002B}")
+Space & sc033::Send("{Blind}+1")
+Space & o::Send("{Blind}+-")
+Space & l::Send("{Blind}-")
+Space & .::Send("{Blind}+/")
+Space & p::Send("{Blind}+.")
+Space & sc027::Send("{Blind}{U+002A}")
+Space & /::Send("{Blind}{sc028}")
+Space & sc028::Send("{Blind}/")
+Space & sc073::Send("{Blind}{sc027}")
+Space & ]::Send("{Blind}+5")
+Space & q::Send("{Blind}{U+007E}")
+
+sc079 & Lshift::Send("{Blind}{sc073}")
+sc079 & a::Send("{Blind}+3")
+sc079 & z::Send("{Blind}+[")
+sc079 & w::Send("{Blind}[")
+sc079 & s::Send("{Blind}+8")
+sc079 & x::Send("{Blind}+@")
+sc079 & e::Send("{Blind}+2")
+sc079 & d::Send("{Blind}+7")
+sc079 & c::Send("{Blind}+]")
+sc079 & r::Send("{Blind}]")
+sc079 & f::Send("{Blind}+9")
+sc079 & v::Send("{Blind}{U+007C}")
+sc079 & g::Send("{Blind}+6")
+sc079 & j::Send("{Blind}{Volume_Up}")
+sc079 & m::Send("{Blind}{Volume_Down}")
+sc079 & i::Send("{Blind}{Esc}")
+sc079 & k::Send("{Blind}{Left}")
+sc079 & sc033::Send("{Blind}{Media_Prev}")
+sc079 & o::Send("{Blind}{Up}")
+sc079 & l::Send("{Blind}{Down}")
+sc079 & .::Send("{Blind}{Media_Stop}")
+sc079 & sc027::Send("{Blind}{Right}")
+sc079 & /::Send("{Blind}{Media_Next}")
+sc079 & q::Send("{Blind}@")
